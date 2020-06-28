@@ -1,6 +1,8 @@
 Welcome to the BMI_Calculator_Flutter wiki!
 # Observations
 - If we have a color property in a widget and widget also have decoration property than the color property needs to be put inside the decoration property of the widget or else gives _ERROR_
+- If we want to use a default theme and we want to add some of our changes to it we can use copyWith() Method<br>
+  Example: ThemeData.dark().copyWith()
 - Const vs Final<br>
   * Both values on a variable cannot be changed later 
   * **Final** can be set only once but a Const Variable is a compile-time constant 
