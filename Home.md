@@ -10,3 +10,4 @@ Welcome to the BMI_Calculator_Flutter wiki!
        const myconst = DateTime.Now() // **will not work error**<br>
        final myfinal = DateTime.Now() // **will work no error**<br>
 - Whenever we add a dependency to pubspec.yaml file we need to stop the app and run it again to make it work properly
+- Use of Gesture Detector instead of Button because FlatButton widget applies its own styling to the child widgets
