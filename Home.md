@@ -9,3 +9,4 @@ Welcome to the BMI_Calculator_Flutter wiki!
   * Const cant have access to anything at run time when your App is running, If there is something after the code has been compiled so we will have to use the final. Example:<br>
        const myconst = DateTime.Now() // **will not work error**<br>
        final myfinal = DateTime.Now() // **will work no error**<br>
+- Whenever we add a dependency to pubspec.yaml file we need to stop the app and run it again to make it work properly
