@@ -13,3 +13,4 @@ Welcome to the BMI_Calculator_Flutter wiki!
 - Use of **Gesture Detector** instead of Button because FlatButton widget applies its own styling to the child widgets
 - We use **keys** in the flutter to keep track of states of widgets.
 - By using dedicated **constants** file for all the constants defined in the app And also Refactoring all the constants name to start with k And followed by Capital Letter we can find all constants in one go Including the Flutter Made Constants
+- **MainAxisAlignment.center** helps us align components to the center of the axis in both Rows and Columns
